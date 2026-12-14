@@ -62,15 +62,6 @@ Mia prefers her own drafts refined over full rewrites.
 
 The first line has to earn the "see more" click with something concrete: a number, a moment, a decision, a surprising fact.
 
-**Banned hook formulas:**
-- "Unpopular opinion:" / "Hot take:" / "I'll say it:"
-- "Here's what nobody tells you" / "what nobody's talking about" / "Most people don't realize"
-- "I was today years old when..."
-- "Stop doing X." / "You're doing X wrong."
-- "X lessons from Y" list promises
-- Opening with a rhetorical question
-- Opening with a one-word line ("Honestly." / "Wild.")
-
 ---
 
 ## Engagement bait (hard ban)
@@ -138,7 +129,7 @@ In fintech these are often the precise term. "proprietary routing" or "transpare
 
 ## Enforcement tiers
 
-- **Hard rule:** invented specifics, engagement bait, banned hooks, hype language, outright-banned words, em dashes, extra reframes beyond the 1 allowed thesis.
+- **Hard rule:** invented specifics, engagement bait, hype language, outright-banned words, em dashes, extra reframes beyond the 1 allowed thesis.
 - **Strong tendency (most of the time):** 1 sentence per line, specific details, contractions, ending on the last real thought, the clarity rules.
 - **Light preference (context decides):** parentheticals, arrow usage, post length.
 
